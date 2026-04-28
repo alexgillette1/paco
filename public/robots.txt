@@ -1,0 +1,9 @@
+# Temporarily allow all access to this app
+User-agent: *
+Allow: /
+
+# Allow all crawlers to index everything
+Disallow:
+
+# Sitemap (if you add one later)
+# Sitemap: https://yourdomain.com/sitemap.xml

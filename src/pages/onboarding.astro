@@ -1,0 +1,10 @@
+---
+import MainLayout from '../layouts/main.astro';
+import PhysicianOnboardingForm from '../components/PhysicianOnboardingForm';
+import { Toaster } from '../components/ui/sonner';
+---
+
+<MainLayout>
+  <PhysicianOnboardingForm client:only="react" />
+  <Toaster client:only="react" />
+</MainLayout>

@@ -1,0 +1,23 @@
+/* Fonts */
+
+@font-face {
+  font-family: 'Uncutsans Variable';
+  src: url('https://cdn.prod.website-files.com/69443f8f28dc7646125aa859/69443f9128dc7646125aaa33_UncutSans-Variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Gambarino';
+  src: url('https://cdn.prod.website-files.com/69443f8f28dc7646125aa859/69443f9128dc7646125aaa5e_Gambarino-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Switzer Variable';
+  src: url('https://cdn.prod.website-files.com/69443f8f28dc7646125aa859/69443f9128dc7646125aaa6f_Switzer-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
